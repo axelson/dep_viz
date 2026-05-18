@@ -5,7 +5,7 @@ defmodule GViz.MixProject do
     [
       app: :gviz,
       version: "0.1.0",
-      elixir: "~> 1.7",
+      elixir: "~> 1.14",
       elixirc_paths: elixirc_paths(Mix.env()),
       start_permanent: Mix.env() == :prod,
       aliases: aliases(),
@@ -32,13 +32,14 @@ defmodule GViz.MixProject do
   # Type `mix help deps` for examples and options.
   defp deps do
     [
-      {:phoenix, "~> 1.7"},
-      {:phoenix_live_view, "~> 0.20.17"},
-      {:phoenix_view, "~> 2.0"},
+      {:phoenix, "~> 1.8"},
+      {:phoenix_live_view, "~> 1.0"},
       {:floki, ">= 0.0.0", only: :test},
+      {:phoenix_test, "~> 0.9", only: :test, runtime: false},
+      {:phoenix_test_playwright, "~> 0.14", only: :test, runtime: false},
       {:phoenix_html, "~> 4.0"},
-      {:phoenix_live_reload, "~> 1.2", only: :dev},
-      {:phoenix_live_dashboard, "~> 0.8.4"},
+      {:phoenix_live_reload, "~> 1.5", only: :dev},
+      {:phoenix_live_dashboard, "~> 0.8.7"},
       {:telemetry_metrics, "~> 1.0"},
       {:telemetry_poller, "~> 1.0"},
       {:gettext, "~> 0.11"},
