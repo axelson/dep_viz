@@ -19,5 +19,6 @@
     "tinyqueue": "^2.0.3"
   },
   "devDependencies": {
+    "vitest": "^4.1.6"
   }
 }

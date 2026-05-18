@@ -242,6 +242,7 @@ function calculateShortestPath(visited, targetId) {
     if (!node) return null
     const parentId = node.parent
 
+    if (parentId === undefined) break
     nodesInPath.push(parentId)
     next = parentId
     depth = node.depth
