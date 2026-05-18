@@ -21,8 +21,7 @@ config :gviz, GVizWeb.Endpoint,
       ~r"priv/static/.*(js|css|png|jpeg|jpg|gif|svg)$",
       ~r"priv/sample_xref/.*(dot)$",
       ~r"dist/.*(js|css|png|jpeg|jpg|gif|svg)$",
-      ~r"lib/gviz_web/(live|views)/.*(ex)$",
-      ~r"lib/gviz_web/templates/.*(ex)$"
+      ~r"lib/gviz_web/(live|controllers|components)/.*(ex|heex)$"
     ]
   ]
 
