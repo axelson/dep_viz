@@ -24,7 +24,7 @@ defmodule GVizWeb.Endpoint do
     at: "/",
     from: :gviz,
     gzip: false,
-    only: ~w(css fonts images js favicon.ico robots.txt)
+    only: GVizWeb.static_paths()
 
   plug Plug.Static,
     at: "/dot_files",

@@ -1,6 +1,6 @@
 <script>
-  window.svgWidth = <%= @svg_width %>
-  window.svgHeight = <%= @svg_height %>
+  window.svgWidth = {@svg_width}
+  window.svgHeight = {@svg_height}
 </script>
 <div></div>
 
@@ -45,7 +45,7 @@
       <div class="tab display-none" data-name="selected-file">Selected File</div>
     </div>
 
-    <%# The highlight box is not shown by default %>
+    <%!-- The highlight box is not shown by default --%>
     <div class="highlight-box">
       <div class="p-4 p-r-0 p-l-0">
         <div class="info-box-section-header">Files that cause the most recompiles:</div>
@@ -64,7 +64,7 @@
       </div>
     </div>
 
-    <%# The file list shows the list of files in the project %>
+    <%!-- The file list shows the list of files in the project --%>
     <div class="info-box-file-list-container">
       <div id="info-box-header" class="info-box-section-header">All files:</div>
       <div class="info-box-file-list monospace"></div>
@@ -73,7 +73,7 @@
       </div>
     </div>
 
-    <%# The file tree is shown on hover %>
+    <%!-- The file tree is shown on hover --%>
     <div class="info-box-file-tree display-none">
       <div class="flex flex-align-center m-b-4">
         <svg class="selected-node-indicator m-r-2"></svg>

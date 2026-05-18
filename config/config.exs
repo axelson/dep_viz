@@ -7,7 +7,7 @@ config :gviz,
 config :gviz, GVizWeb.Endpoint,
   url: [host: "localhost"],
   secret_key_base: "8xJzBHfqJr4addPiUqlefBIipUwmvDirioranvyHijBkSYSviZHK2WKoAjQsYTqF",
-  render_errors: [view: GVizWeb.ErrorView, accepts: ~w(html json), layout: false],
+  render_errors: [formats: [html: GVizWeb.ErrorHTML], layout: false],
   pubsub_server: GViz.PubSub,
   live_view: [signing_salt: "atPPIhiP"]
 
