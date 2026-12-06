@@ -19,6 +19,7 @@
     "tinyqueue": "^2.0.3"
   },
   "devDependencies": {
+    "playwright": "^1.60.0",
     "vitest": "^4.1.6"
   }
 }

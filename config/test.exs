@@ -1,10 +1,12 @@
 import Config
 
-# We don't run a server during test. If one is required,
-# you can enable the server option below.
 config :gviz, GVizWeb.Endpoint,
-  http: [port: 4002],
-  server: false
+  http: [ip: {127, 0, 0, 1}, port: 4002],
+  server: true
 
-# Print only warnings and errors during test
+config :phoenix_test,
+  endpoint: GVizWeb.Endpoint,
+  otp_app: :gviz,
+  playwright: []
+
 config :logger, level: :warning
