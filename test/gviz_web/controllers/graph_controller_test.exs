@@ -6,6 +6,12 @@ defmodule GVizWeb.GraphControllerTest do
     assert html_response(conn, 200) =~ "Welcome to DepViz!"
   end
 
+  test "GET / sets the SVG dimensions in an inline script", %{conn: conn} do
+    html = conn |> get("/") |> html_response(200)
+    assert html =~ "window.svgWidth = 1000"
+    assert html =~ "window.svgHeight = 800"
+  end
+
   test "GET / includes file upload input", %{conn: conn} do
     conn = get(conn, "/")
     assert html_response(conn, 200) =~ "file-selector"
