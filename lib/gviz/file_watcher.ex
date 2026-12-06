@@ -31,7 +31,7 @@ defmodule GViz.FileWatcher do
   end
 
   def handle_info(msg, state) do
-    Logger.debug("Unhandled message: #{inspect msg}")
+    Logger.debug("Unhandled message: #{inspect(msg)}")
     {:noreply, state}
   end
 

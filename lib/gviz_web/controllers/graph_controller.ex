@@ -98,7 +98,7 @@ defmodule GVizWeb.GraphController do
 
   defp sample_dot_files do
     File.ls!(Path.join(:code.priv_dir(:gviz), "sample_xref"))
-    |> Enum.filter(& String.ends_with?(&1, ".dot"))
+    |> Enum.filter(&String.ends_with?(&1, ".dot"))
     |> Enum.sort()
   end
 end
