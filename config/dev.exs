@@ -8,7 +8,7 @@ import Config
 # with webpack to recompile .js and .css sources.
 config :gviz, GVizWeb.Endpoint,
   url: [host: "gviz.home.lan"],
-  http: [port: 4040],
+  http: [port: String.to_integer(System.get_env("PORT", "4040"))],
   debug_errors: true,
   code_reloader: true,
   check_origin: false,
